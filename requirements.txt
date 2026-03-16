@@ -1,0 +1,15 @@
+customtkinter
+cryptography
+reportlab
+segno
+psutil
+pillow
+pytesseract
+pdfminer.six
+python-docx
+pandas
+spacy
+presidio-analyzer
+presidio-anonymizer
+opencv-python
+ultralytics

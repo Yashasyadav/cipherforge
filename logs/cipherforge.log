@@ -1,0 +1,549 @@
+timestamp=2026-03-16T04:16:54.333790 | level=INFO | operation_type=TEST | target=sample-target | result=SUCCESS | message=logger smoke test
+timestamp=2026-03-16T07:57:47.189786 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Scanning for connected Android devices via ADB...
+timestamp=2026-03-16T07:57:47.190992 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=ADB not found. Ensure 'adb' is installed and present in PATH.
+timestamp=2026-03-16T07:57:47.191107 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=ADB device scan failed: ADB_NOT_FOUND
+timestamp=2026-03-16T07:59:14.539866 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=Safety notice: \\.\PHYSICALDRIVE0 appears to be a system-critical drive.
+timestamp=2026-03-16T07:59:16.550036 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=File encrypted prior to overwrite.
+timestamp=2026-03-16T07:59:16.589931 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Starting Gutmann 32-pass overwrite...
+timestamp=2026-03-16T07:59:16.590114 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 1/32
+timestamp=2026-03-16T07:59:17.019421 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 2/32
+timestamp=2026-03-16T07:59:17.394818 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 3/32
+timestamp=2026-03-16T07:59:17.834495 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 4/32
+timestamp=2026-03-16T07:59:18.221987 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 5/32
+timestamp=2026-03-16T07:59:18.581794 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 6/32
+timestamp=2026-03-16T07:59:18.925068 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 7/32
+timestamp=2026-03-16T07:59:19.280315 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 8/32
+timestamp=2026-03-16T07:59:19.605798 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 9/32
+timestamp=2026-03-16T07:59:19.960990 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 10/32
+timestamp=2026-03-16T07:59:20.364215 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 11/32
+timestamp=2026-03-16T07:59:20.778989 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 12/32
+timestamp=2026-03-16T07:59:21.168009 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 13/32
+timestamp=2026-03-16T07:59:21.561720 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 14/32
+timestamp=2026-03-16T07:59:21.981940 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 15/32
+timestamp=2026-03-16T07:59:22.391002 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 16/32
+timestamp=2026-03-16T07:59:22.770546 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 17/32
+timestamp=2026-03-16T07:59:23.180880 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 18/32
+timestamp=2026-03-16T07:59:23.636092 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 19/32
+timestamp=2026-03-16T07:59:24.056313 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 20/32
+timestamp=2026-03-16T07:59:24.475814 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 21/32
+timestamp=2026-03-16T07:59:24.910713 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 22/32
+timestamp=2026-03-16T07:59:25.333104 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 23/32
+timestamp=2026-03-16T07:59:25.708773 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 24/32
+timestamp=2026-03-16T07:59:26.060491 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 25/32
+timestamp=2026-03-16T07:59:26.400778 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 26/32
+timestamp=2026-03-16T07:59:26.777390 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 27/32
+timestamp=2026-03-16T07:59:27.190044 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 28/32
+timestamp=2026-03-16T07:59:27.577217 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 29/32
+timestamp=2026-03-16T07:59:27.958140 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 30/32
+timestamp=2026-03-16T07:59:28.303420 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 31/32
+timestamp=2026-03-16T07:59:28.690729 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 32/32
+timestamp=2026-03-16T07:59:29.117402 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Verified removal of: Unconfirmed 822891.crdownload
+timestamp=2026-03-16T07:59:29.117559 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=--- Starting Free Space Sanitization ---
+timestamp=2026-03-16T07:59:29.117602 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Targeting drive C: for free space wipe.
+timestamp=2026-03-16T07:59:29.121346 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=SDelete not found in PATH, skipping optional pass.
+timestamp=2026-03-16T07:59:29.166805 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] To remove as much data as possible, please close all other applications while
+timestamp=2026-03-16T07:59:29.167248 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] running CIPHER /W.
+timestamp=2026-03-16T07:59:29.167443 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing 0x00
+timestamp=2026-03-16T07:59:40.570604 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing 0xFF
+timestamp=2026-03-16T07:59:54.747738 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing Random Numbers
+timestamp=2026-03-16T08:00:29.381080 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T08:00:29.381296 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T08:00:29.381344 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T08:00:29.418059 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=--- Clearing System Traces ---
+timestamp=2026-03-16T08:00:29.893521 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Windows trace cleanup completed.
+timestamp=2026-03-16T08:00:29.951933 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Secure deletion process complete.
+timestamp=2026-03-16T09:37:09.345773 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Scanning for connected Android devices via ADB...
+timestamp=2026-03-16T09:37:09.347889 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=ADB not found. Ensure 'adb' is installed and present in PATH.
+timestamp=2026-03-16T09:37:09.348042 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=ADB device scan failed: ADB_NOT_FOUND
+timestamp=2026-03-16T10:12:27.282556 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Scanning for connected Android devices via ADB...
+timestamp=2026-03-16T10:12:27.284104 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=ADB not found. Ensure 'adb' is installed and present in PATH.
+timestamp=2026-03-16T10:12:27.284208 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=ADB device scan failed: ADB_NOT_FOUND
+timestamp=2026-03-16T10:12:48.536082 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=Safety notice: \\.\PHYSICALDRIVE0 appears to be a system-critical drive.
+timestamp=2026-03-16T10:12:48.536488 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Sanitizing file 1/2: sample.txt
+timestamp=2026-03-16T10:12:48.549334 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=File encrypted prior to overwrite.
+timestamp=2026-03-16T10:12:48.626754 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Starting Gutmann 32-pass overwrite...
+timestamp=2026-03-16T10:12:48.626868 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 1/32
+timestamp=2026-03-16T10:12:48.652663 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 2/32
+timestamp=2026-03-16T10:12:48.676998 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 3/32
+timestamp=2026-03-16T10:12:48.700284 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 4/32
+timestamp=2026-03-16T10:12:48.720753 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 5/32
+timestamp=2026-03-16T10:12:48.742445 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 6/32
+timestamp=2026-03-16T10:12:48.762037 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 7/32
+timestamp=2026-03-16T10:12:48.786422 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 8/32
+timestamp=2026-03-16T10:12:48.806332 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 9/32
+timestamp=2026-03-16T10:12:48.823753 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 10/32
+timestamp=2026-03-16T10:12:48.846314 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 11/32
+timestamp=2026-03-16T10:12:48.866305 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 12/32
+timestamp=2026-03-16T10:12:48.887195 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 13/32
+timestamp=2026-03-16T10:12:48.908181 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 14/32
+timestamp=2026-03-16T10:12:48.924519 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 15/32
+timestamp=2026-03-16T10:12:48.939382 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 16/32
+timestamp=2026-03-16T10:12:48.953947 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 17/32
+timestamp=2026-03-16T10:12:48.969340 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 18/32
+timestamp=2026-03-16T10:12:48.984042 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 19/32
+timestamp=2026-03-16T10:12:49.002730 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 20/32
+timestamp=2026-03-16T10:12:49.025570 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 21/32
+timestamp=2026-03-16T10:12:49.043141 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 22/32
+timestamp=2026-03-16T10:12:49.063606 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 23/32
+timestamp=2026-03-16T10:12:49.083533 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 24/32
+timestamp=2026-03-16T10:12:49.103987 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 25/32
+timestamp=2026-03-16T10:12:49.125696 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 26/32
+timestamp=2026-03-16T10:12:49.145985 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 27/32
+timestamp=2026-03-16T10:12:49.162795 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 28/32
+timestamp=2026-03-16T10:12:49.181648 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 29/32
+timestamp=2026-03-16T10:12:49.197569 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 30/32
+timestamp=2026-03-16T10:12:49.214191 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 31/32
+timestamp=2026-03-16T10:12:49.238780 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 32/32
+timestamp=2026-03-16T10:12:49.262046 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Verified removal of: test_ai
+timestamp=2026-03-16T10:12:49.262164 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Sanitizing file 2/2: sensitive.txt
+timestamp=2026-03-16T10:12:49.262697 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=File encrypted prior to overwrite.
+timestamp=2026-03-16T10:12:49.277207 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Starting Gutmann 32-pass overwrite...
+timestamp=2026-03-16T10:12:49.277324 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 1/32
+timestamp=2026-03-16T10:12:49.297116 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 2/32
+timestamp=2026-03-16T10:12:49.326440 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 3/32
+timestamp=2026-03-16T10:12:49.355328 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 4/32
+timestamp=2026-03-16T10:12:49.381360 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 5/32
+timestamp=2026-03-16T10:12:49.412700 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 6/32
+timestamp=2026-03-16T10:12:49.433220 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 7/32
+timestamp=2026-03-16T10:12:49.455462 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 8/32
+timestamp=2026-03-16T10:12:49.477163 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 9/32
+timestamp=2026-03-16T10:12:49.492821 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 10/32
+timestamp=2026-03-16T10:12:49.516369 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 11/32
+timestamp=2026-03-16T10:12:49.531492 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 12/32
+timestamp=2026-03-16T10:12:49.554027 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 13/32
+timestamp=2026-03-16T10:12:49.576187 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 14/32
+timestamp=2026-03-16T10:12:49.592001 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 15/32
+timestamp=2026-03-16T10:12:49.607919 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 16/32
+timestamp=2026-03-16T10:12:49.623438 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 17/32
+timestamp=2026-03-16T10:12:49.637601 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 18/32
+timestamp=2026-03-16T10:12:49.652331 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 19/32
+timestamp=2026-03-16T10:12:49.670450 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 20/32
+timestamp=2026-03-16T10:12:49.690751 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 21/32
+timestamp=2026-03-16T10:12:49.705402 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 22/32
+timestamp=2026-03-16T10:12:49.731215 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 23/32
+timestamp=2026-03-16T10:12:49.764252 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 24/32
+timestamp=2026-03-16T10:12:49.788051 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 25/32
+timestamp=2026-03-16T10:12:49.810624 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 26/32
+timestamp=2026-03-16T10:12:49.837550 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 27/32
+timestamp=2026-03-16T10:12:49.855492 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 28/32
+timestamp=2026-03-16T10:12:49.871510 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 29/32
+timestamp=2026-03-16T10:12:49.887445 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 30/32
+timestamp=2026-03-16T10:12:49.902962 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 31/32
+timestamp=2026-03-16T10:12:49.924943 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 32/32
+timestamp=2026-03-16T10:12:49.949235 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Verified removal of: test_ai
+timestamp=2026-03-16T10:12:49.949337 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Removing empty directory structure: D:/Chiperforge/test_ai
+timestamp=2026-03-16T10:12:49.949658 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Verified removal of: test_ai
+timestamp=2026-03-16T10:12:49.949724 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=--- Starting Free Space Sanitization ---
+timestamp=2026-03-16T10:12:49.949761 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Targeting drive D: for free space wipe.
+timestamp=2026-03-16T10:12:50.020630 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete] ÿþ
+timestamp=2026-03-16T10:12:50.020753 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.020794 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S D e l e t e   v 2 . 0 6   -   S e c u r e   f i l e   d e l e t e 
+timestamp=2026-03-16T10:12:50.020823 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.020849 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  C o p y r i g h t   ( C )   1 9 9 9 - 2 0 2 6   M a r k   R u s s i n o v i c h 
+timestamp=2026-03-16T10:12:50.020875 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.020898 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S y s i n t e r n a l s   -   w w w . s y s i n t e r n a l s . c o m 
+timestamp=2026-03-16T10:12:50.020922 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.020945 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.020967 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021029 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S Y S I N T E R N A L S   S O F T W A R E   L I C E N S E   T E R M S 
+timestamp=2026-03-16T10:12:50.021063 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021091 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e s e   l i c e n s e   t e r m s   a r e   a n   a g r e e m e n t   b e t w e e n   S y s i n t e r n a l s ( a   w h o l l y   o w n e d   s u b s i d i a r y   o f   M i c r o s o f t   C o r p o r a t i o n )   a n d   y o u . P l e a s e   r e a d   t h e m . T h e y   a p p l y   t o   t h e   s o f t w a r e   y o u   a r e   d o w n l o a d i n g   f r o m   h t t p s : / / s y s i n t e r n a l s . c o m ,   w h i c h   i n c l u d e s   t h e   m e d i a   o n   w h i c h   y o u   r e c e i v e d   i t ,   i f   a n y . T h e   t e r m s   a l s o   a p p l y   t o   a n y   S y s i n t e r n a l s 
+timestamp=2026-03-16T10:12:50.021117 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021139 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   u p d a t e s , 
+timestamp=2026-03-16T10:12:50.021162 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021186 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * s u p p l e m e n t s , 
+timestamp=2026-03-16T10:12:50.021210 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021232 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * I n t e r n e t   -   b a s e d   s e r v i c e s , 
+timestamp=2026-03-16T10:12:50.021254 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021277 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * a n d   s u p p o r t   s e r v i c e s 
+timestamp=2026-03-16T10:12:50.021299 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021320 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  f o r   t h i s   s o f t w a r e ,   u n l e s s   o t h e r   t e r m s   a c c o m p a n y   t h o s e   i t e m s . I f   s o ,   t h o s e   t e r m s   a p p l y . 
+timestamp=2026-03-16T10:12:50.021347 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021369 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  B Y   U S I N G   T H E   S O F T W A R E ,   Y O U   A C C E P T   T H E S E   T E R M S . I F   Y O U   D O   N O T   A C C E P T   T H E M ,   D O   N O T   U S E   T H E   S O F T W A R E . 
+timestamp=2026-03-16T10:12:50.021392 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021413 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021435 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021455 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  I f   y o u   c o m p l y   w i t h   t h e s e   l i c e n s e   t e r m s ,   y o u   h a v e   t h e   r i g h t s   b e l o w . 
+timestamp=2026-03-16T10:12:50.021477 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021505 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  I N S T A L L A T I O N   A N D   U S E R   R I G H T S 
+timestamp=2026-03-16T10:12:50.021528 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021550 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  Y o u   m a y   i n s t a l l   a n d   u s e   a n y   n u m b e r   o f   c o p i e s   o f   t h e   s o f t w a r e   o n   y o u r   d e v i c e s . 
+timestamp=2026-03-16T10:12:50.021616 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021641 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021663 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021684 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S C O P E   O F   L I C E N S E 
+timestamp=2026-03-16T10:12:50.021707 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021730 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e   s o f t w a r e   i s   l i c e n s e d ,   n o t   s o l d . T h i s   a g r e e m e n t   o n l y   g i v e s   y o u   s o m e   r i g h t s   t o   u s e   t h e   s o f t w a r e . S y s i n t e r n a l s   r e s e r v e s   a l l   o t h e r   r i g h t s . U n l e s s   a p p l i c a b l e   l a w   g i v e s   y o u   m o r e   r i g h t s   d e s p i t e   t h i s   l i m i t a t i o n ,   y o u   m a y   u s e   t h e   s o f t w a r e   o n l y   a s   e x p r e s s l y   p e r m i t t e d   i n   t h i s   a g r e e m e n t . I n   d o i n g   s o ,   y o u   m u s t   c o m p l y   w i t h   a n y   t e c h n i c a l   l i m i t a t i o n s   i n   t h e   s o f t w a r e   t h a t   o n l y   a l l o w   y o u   t o   u s e   i t   i n   c e r t a i n   w a y s . Y o u   m a y   n o t 
+timestamp=2026-03-16T10:12:50.021756 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021779 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   w o r k   a r o u n d   a n y   t e c h n i c a l   l i m i t a t i o n s   i n   t h e   s o f t w a r e ; 
+timestamp=2026-03-16T10:12:50.021803 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021826 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * r e v e r s e   e n g i n e e r ,   d e c o m p i l e   o r   d i s a s s e m b l e   t h e   s o f t w a r e ,   e x c e p t   a n d   o n l y   t o   t h e   e x t e n t   t h a t   a p p l i c a b l e   l a w   e x p r e s s l y   p e r m i t s ,   d e s p i t e   t h i s   l i m i t a t i o n ; 
+timestamp=2026-03-16T10:12:50.021853 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021875 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * m a k e   m o r e   c o p i e s   o f   t h e   s o f t w a r e   t h a n   s p e c i f i e d   i n   t h i s   a g r e e m e n t   o r   a l l o w e d   b y   a p p l i c a b l e   l a w ,   d e s p i t e   t h i s   l i m i t a t i o n ; 
+timestamp=2026-03-16T10:12:50.021898 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021920 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * p u b l i s h   t h e   s o f t w a r e   f o r   o t h e r s   t o   c o p y ; 
+timestamp=2026-03-16T10:12:50.021943 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.021964 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * r e n t ,   l e a s e   o r   l e n d   t h e   s o f t w a r e ; 
+timestamp=2026-03-16T10:12:50.021986 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022008 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * t r a n s f e r   t h e   s o f t w a r e   o r   t h i s   a g r e e m e n t   t o   a n y   t h i r d   p a r t y ;   o r 
+timestamp=2026-03-16T10:12:50.022032 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022054 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   u s e   t h e   s o f t w a r e   f o r   c o m m e r c i a l   s o f t w a r e   h o s t i n g   s e r v i c e s . 
+timestamp=2026-03-16T10:12:50.022077 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022098 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022119 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022140 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S E N S I T I V E   I N F O R M A T I O N 
+timestamp=2026-03-16T10:12:50.022162 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022216 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  P l e a s e   b e   a w a r e   t h a t ,   s i m i l a r   t o   o t h e r   d e b u g   t o o l s   t h a t   c a p t u r e    p r o c e s s   s t a t e    i n f o r m a t i o n ,   f i l e s   s a v e d   b y   S y s i n t e r n a l s   t o o l s   m a y   i n c l u d e   p e r s o n a l l y   i d e n t i f i a b l e   o r   o t h e r   s e n s i t i v e   i n f o r m a t i o n ( s u c h   a s   u s e r n a m e s ,   p a s s w o r d s ,   p a t h s   t o   f i l e s   a c c e s s e d ,   a n d   p a t h s   t o   r e g i s t r y   a c c e s s e d ) . B y   u s i n g   t h i s   s o f t w a r e ,   y o u   a c k n o w l e d g e   t h a t   y o u   a r e   a w a r e   o f   t h i s   a n d   t a k e   s o l e   r e s p o n s i b i l i t y   f o r   a n y   p e r s o n a l l y   i d e n t i f i a b l e   o r   o t h e r   s e n s i t i v e   i n f o r m a t i o n   p r o v i d e d   t o   M i c r o s o f t   o r   a n y   o t h e r   p a r t y   t h r o u g h   y o u r   u s e   o f   t h e   s o f t w a r e . 
+timestamp=2026-03-16T10:12:50.022248 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022272 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022295 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022327 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  D A T A   C O L L E C T I O N 
+timestamp=2026-03-16T10:12:50.022355 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022380 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e   S y s i n t e r n a l s   t o o l s   d o   n o t   c o l l e c t   a n y   d a t a . P l e a s e   r e f e r   t o   t h e   M i c r o s o f t   P r i v a c y   S t a t e m e n t   -   h t t p s : / / a k a . m s / p r i v a c y   . 
+timestamp=2026-03-16T10:12:50.022404 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022427 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022449 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022472 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  D O C U M E N T A T I O N 
+timestamp=2026-03-16T10:12:50.022496 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022522 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  A n y   p e r s o n   t h a t   h a s   v a l i d   a c c e s s   t o   y o u r   c o m p u t e r   o r   i n t e r n a l   n e t w o r k   m a y   c o p y   a n d   u s e   t h e   d o c u m e n t a t i o n   f o r   y o u r   i n t e r n a l ,   r e f e r e n c e   p u r p o s e s . 
+timestamp=2026-03-16T10:12:50.022548 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022573 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022596 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022619 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  E X P O R T   R E S T R I C T I O N S 
+timestamp=2026-03-16T10:12:50.022643 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022666 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e   s o f t w a r e   i s   s u b j e c t   t o   U n i t e d   S t a t e s   e x p o r t   l a w s   a n d   r e g u l a t i o n s . Y o u   m u s t   c o m p l y   w i t h   a l l   d o m e s t i c   a n d   i n t e r n a t i o n a l   e x p o r t   l a w s   a n d   r e g u l a t i o n s   t h a t   a p p l y   t o   t h e   s o f t w a r e . T h e s e   l a w s   i n c l u d e   r e s t r i c t i o n s   o n   d e s t i n a t i o n s ,   e n d   u s e r s   a n d   e n d   u s e . F o r   a d d i t i o n a l   i n f o r m a t i o n ,   s e e   h t t p s : / / m i c r o s o f t . c o m / e x p o r t i n g   . 
+timestamp=2026-03-16T10:12:50.022692 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022716 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022740 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022763 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S U P P O R T   S E R V I C E S 
+timestamp=2026-03-16T10:12:50.022788 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022811 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  B e c a u s e   t h i s   s o f t w a r e   i s   " a s   i s ,   "   w e   m a y   n o t   p r o v i d e   s u p p o r t   s e r v i c e s   f o r   i t . 
+timestamp=2026-03-16T10:12:50.022835 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022859 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022883 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022906 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  E N T I R E   A G R E E M E N T 
+timestamp=2026-03-16T10:12:50.022931 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.022955 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h i s   a g r e e m e n t ,   a n d   t h e   t e r m s   f o r   s u p p l e m e n t s ,   u p d a t e s ,   I n t e r n e t   -   b a s e d   s e r v i c e s   a n d   s u p p o r t   s e r v i c e s   t h a t   y o u   u s e ,   a r e   t h e   e n t i r e   a g r e e m e n t   f o r   t h e   s o f t w a r e   a n d   s u p p o r t   s e r v i c e s . 
+timestamp=2026-03-16T10:12:50.022982 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023008 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023032 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023055 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  A P P L I C A B L E   L A W 
+timestamp=2026-03-16T10:12:50.023080 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023104 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  U n i t e d   S t a t e s . I f   y o u   a c q u i r e d   t h e   s o f t w a r e   i n   t h e   U n i t e d   S t a t e s ,   W a s h i n g t o n   s t a t e   l a w   g o v e r n s   t h e   i n t e r p r e t a t i o n   o f   t h i s   a g r e e m e n t   a n d   a p p l i e s   t o   c l a i m s   f o r   b r e a c h   o f   i t ,   r e g a r d l e s s   o f   c o n f l i c t   o f   l a w s   p r i n c i p l e s . T h e   l a w s   o f   t h e   s t a t e   w h e r e   y o u   l i v e   g o v e r n   a l l   o t h e r   c l a i m s ,   i n c l u d i n g   c l a i m s   u n d e r   s t a t e   c o n s u m e r   p r o t e c t i o n   l a w s ,   u n f a i r   c o m p e t i t i o n   l a w s ,   a n d   i n   t o r t . 
+timestamp=2026-03-16T10:12:50.023131 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023156 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  O u t s i d e   t h e   U n i t e d   S t a t e s . I f   y o u   a c q u i r e d   t h e   s o f t w a r e   i n   a n y   o t h e r   c o u n t r y ,   t h e   l a w s   o f   t h a t   c o u n t r y   a p p l y . 
+timestamp=2026-03-16T10:12:50.023181 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023205 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023228 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023251 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  L E G A L   E F F E C T 
+timestamp=2026-03-16T10:12:50.023291 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023326 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h i s   a g r e e m e n t   d e s c r i b e s   c e r t a i n   l e g a l   r i g h t s . Y o u   m a y   h a v e   o t h e r   r i g h t s   u n d e r   t h e   l a w s   o f   y o u r   c o u n t r y . Y o u   m a y   a l s o   h a v e   r i g h t s   w i t h   r e s p e c t   t o   t h e   p a r t y   f r o m   w h o m   y o u   a c q u i r e d   t h e   s o f t w a r e . T h i s   a g r e e m e n t   d o e s   n o t   c h a n g e   y o u r   r i g h t s   u n d e r   t h e   l a w s   o f   y o u r   c o u n t r y   i f   t h e   l a w s   o f   y o u r   c o u n t r y   d o   n o t   p e r m i t   i t   t o   d o   s o . 
+timestamp=2026-03-16T10:12:50.023355 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023379 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023404 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023428 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  D I S C L A I M E R   O F   W A R R A N T Y 
+timestamp=2026-03-16T10:12:50.023453 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023504 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e   s o f t w a r e   i s   l i c e n s e d   " a s   -   i s . "   Y o u   b e a r   t h e   r i s k   o f   u s i n g   i t . S y s i n t e r n a l s   g i v e s   n o   e x p r e s s   w a r r a n t i e s ,   g u a r a n t e e s   o r   c o n d i t i o n s . Y o u   m a y   h a v e   a d d i t i o n a l   c o n s u m e r   r i g h t s   u n d e r   y o u r   l o c a l   l a w s   w h i c h   t h i s   a g r e e m e n t   c a n n o t   c h a n g e . T o   t h e   e x t e n t   p e r m i t t e d   u n d e r   y o u r   l o c a l   l a w s ,   s y s i n t e r n a l s   e x c l u d e s   t h e   i m p l i e d   w a r r a n t i e s   o f   m e r c h a n t a b i l i t y ,   f i t n e s s   f o r   a   p a r t i c u l a r   p u r p o s e   a n d   n o n   -   i n f r i n g e m e n t . 
+timestamp=2026-03-16T10:12:50.023540 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023567 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023599 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023632 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  L I M I T A T I O N   O N   A N D   E X C L U S I O N   O F   R E M E D I E S   A N D   D A M A G E S 
+timestamp=2026-03-16T10:12:50.023666 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023695 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  Y o u   c a n   r e c o v e r   f r o m   s y s i n t e r n a l s   a n d   i t s   s u p p l i e r s   o n l y   d i r e c t   d a m a g e s   u p   t o   U . S . $ 5 . 0 0 . Y o u   c a n n o t   r e c o v e r   a n y   o t h e r   d a m a g e s ,   i n c l u d i n g   c o n s e q u e n t i a l ,   l o s t   p r o f i t s ,   s p e c i a l ,   i n d i r e c t   o r   i n c i d e n t a l   d a m a g e s . 
+timestamp=2026-03-16T10:12:50.023785 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023820 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h i s   l i m i t a t i o n   a p p l i e s   t o 
+timestamp=2026-03-16T10:12:50.023848 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023880 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   a n y t h i n g   r e l a t e d   t o   t h e   s o f t w a r e ,   s e r v i c e s ,   c o n t e n t ( i n c l u d i n g   c o d e )   o n   t h i r d   p a r t y   I n t e r n e t   s i t e s ,   o r   t h i r d   p a r t y   p r o g r a m s ;   a n d 
+timestamp=2026-03-16T10:12:50.023911 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.023942 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   c l a i m s   f o r   b r e a c h   o f   c o n t r a c t ,   b r e a c h   o f   w a r r a n t y ,   g u a r a n t e e   o r   c o n d i t i o n ,   s t r i c t   l i a b i l i t y ,   n e g l i g e n c e ,   o r   o t h e r   t o r t   t o   t h e   e x t e n t   p e r m i t t e d   b y   a p p l i c a b l e   l a w . 
+timestamp=2026-03-16T10:12:50.024068 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.024169 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  I t   a l s o   a p p l i e s   e v e n   i f   S y s i n t e r n a l s   k n e w   o r   s h o u l d   h a v e   k n o w n   a b o u t   t h e   p o s s i b i l i t y   o f   t h e   d a m a g e s . T h e   a b o v e   l i m i t a t i o n   o r   e x c l u s i o n   m a y   n o t   a p p l y   t o   y o u   b e c a u s e   y o u r   c o u n t r y   m a y   n o t   a l l o w   t h e   e x c l u s i o n   o r   l i m i t a t i o n   o f   i n c i d e n t a l ,   c o n s e q u e n t i a l   o r   o t h e r   d a m a g e s . 
+timestamp=2026-03-16T10:12:50.024375 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.024464 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  P l e a s e   n o t e   :   A s   t h i s   s o f t w a r e   i s   d i s t r i b u t e d   i n   Q u e b e c ,   C a n a d a ,   s o m e   o f   t h e   c l a u s e s   i n   t h i s   a g r e e m e n t   a r e   p r o v i d e d   b e l o w   i n   F r e n c h . 
+timestamp=2026-03-16T10:12:50.024534 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.024617 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  R e m a r q u e   :   C e   l o g i c i e l   é t a n t   d i s t r i b u é   a u   Q u é b e c ,   C a n a d a ,   c e r t a i n e s   d e s   c l a u s e s   d a n s   c e   c o n t r a t   s o n t   f o u r n i e s   c i   -   d e s s o u s   e n   f r a n ç a i s . 
+timestamp=2026-03-16T10:12:50.024666 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.024705 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  	 	       E X O N É R A T I O N   D E   G A R A N T I E . L e   l o g i c i e l   v i s é   p a r   u n e   l i c e n c e   e s t   o f f e r t   «   t e l   q u e l   » . T o u t e   u t i l i s a t i o n   d e   c e   l o g i c i e l   e s t   à   v o t r e   s e u l e   r i s q u e   e t   p é r i l . S y s i n t e r n a l s   n ' a c c o r d e   a u c u n e   a u t r e   g a r a n t i e   e x p r e s s e .   V o u s   p o u v e z   b é n é f i c i e r   d e   d r o i t s   a d d i t i o n n e l s   e n   v e r t u   d u   d r o i t   l o c a l   s u r   l a   p r o t e c t i o n   d u e s   c o n s o m m a t e u r s ,   q u e   c e   c o n t r a t   n e   p e u t   m o d i f i e r .   L a   o u   e l l e s   s o n t   p e r m i s e s   p a r   l e   d r o i t   l o c a l e ,   l e s   g a r a n t i e s   i m p l i c i t e s   d e   q u a l i t é   m a r c h a n d e ,   d ' a d é q u a t i o n   à   u n   u s a g e   p a r t i c u l i e r   e t   d ' a b s e n c e   d e   c o n t r e f a ç o n   s o n t   e x c l u e s . 
+timestamp=2026-03-16T10:12:50.024752 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.024810 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  	 	       L I M I T A T I O N   D E S   D O M M A G E S   -   I N T É R Ê T S   E T   E X C L U S I O N   D E   R E S P O N S A B I L I T É   P O U R   L E S   D O M M A G E S . V o u s   p o u v e z   o b t e n i r   d e   S y s i n t e r n a l s   e t   d e   s e s   f o u r n i s s e u r s   u n e   i n d e m n i s a t i o n   e n   c a s   d e   d o m m a g e s   d i r e c t s   u n i q u e m e n t   à   h a u t e u r   d e   5 ,   0 0   $   U S . V o u s   n e   p o u v e z   p r é t e n d r e   à   a u c u n e   i n d e m n i s a t i o n   p o u r   l e s   a u t r e s   d o m m a g e s ,   y   c o m p r i s   l e s   d o m m a g e s   s p é c i a u x ,   i n d i r e c t s   o u   a c c e s s o i r e s   e t   p e r t e s   d e   b é n é f i c e s . 
+timestamp=2026-03-16T10:12:50.024850 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.024878 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.024904 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.024930 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  	 	       C e t t e   l i m i t a t i o n   c o n c e r n e   : 
+timestamp=2026-03-16T10:12:50.024994 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025025 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  t o u t   c e   q u i   e s t   r e l i é   a u   l o g i c i e l ,   a u x   s e r v i c e s   o u   a u   c o n t e n u ( y   c o m p r i s   l e   c o d e )   f i g u r a n t   s u r   d e s   s i t e s   I n t e r n e t   t i e r s   o u   d a n s   d e s   p r o g r a m m e s   t i e r s ;   e t 
+timestamp=2026-03-16T10:12:50.025054 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025081 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  l e s   r é c l a m a t i o n s   a u   t i t r e   d e   v i o l a t i o n   d e   c o n t r a t   o u   d e   g a r a n t i e ,   o u   a u   t i t r e   d e   r e s p o n s a b i l i t é   s t r i c t e ,   d e   n é g l i g e n c e   o u   d ' u n e   a u t r e   f a u t e   d a n s   l a   l i m i t e   a u t o r i s é e   p a r   l a   l o i   e n   v i g u e u r . 
+timestamp=2026-03-16T10:12:50.025159 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025199 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025231 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025261 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  E l l e   s ' a p p l i q u e   é g a l e m e n t ,   m ê m e   s i   S y s i n t e r n a l s   c o n n a i s s a i t   o u   d e v r a i t   c o n n a î t r e   l ' é v e n t u a l i t é   d ' u n   t e l   d o m m a g e .   S i   v o t r e   p a y s   n ' a u t o r i s e   p a s   l ' e x c l u s i o n   o u   l a   l i m i t a t i o n   d e   r e s p o n s a b i l i t é   p o u r   l e s   d o m m a g e s   i n d i r e c t s ,   a c c e s s o i r e s   o u   d e   q u e l q u e   n a t u r e   q u e   c e   s o i t ,   i l   s e   p e u t   q u e   l a   l i m i t a t i o n   o u   l ' e x c l u s i o n   c i   -   d e s s u s   n e   s ' a p p l i q u e r a   p a s   à   v o t r e   é g a r d . 
+timestamp=2026-03-16T10:12:50.025292 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025320 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  E F F E T   J U R I D I Q U E . L e   p r é s e n t   c o n t r a t   d é c r i t   c e r t a i n s   d r o i t s   j u r i d i q u e s . V o u s   p o u r r i e z   a v o i r   d ' a u t r e s   d r o i t s   p r é v u s   p a r   l e s   l o i s   d e   v o t r e   p a y s .   L e   p r é s e n t   c o n t r a t   n e   m o d i f i e   p a s   l e s   d r o i t s   q u e   v o u s   c o n f è r e n t   l e s   l o i s   d e   v o t r e   p a y s   s i   c e l l e s - c i   n e   l e   p e r m e t t e n t   p a s . 
+timestamp=2026-03-16T10:12:50.025350 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025375 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025401 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025425 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h i s   i s   t h e   f i r s t   r u n   o f   t h i s   p r o g r a m .   Y o u   m u s t   a c c e p t   E U L A   t o   c o n t i n u e . 
+timestamp=2026-03-16T10:12:50.025450 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025475 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  U s e   - a c c e p t e u l a   t o   a c c e p t   E U L A . 
+timestamp=2026-03-16T10:12:50.025505 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025530 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.025554 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.032484 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T10:12:50.080718 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] To remove as much data as possible, please close all other applications while
+timestamp=2026-03-16T10:12:50.080851 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] running CIPHER /W.
+timestamp=2026-03-16T10:12:50.081074 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing 0x00
+timestamp=2026-03-16T10:19:09.798778 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing 0xFF
+timestamp=2026-03-16T10:25:13.838263 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing Random Numbers
+timestamp=2026-03-16T10:33:30.116967 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T10:33:30.117324 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T10:33:30.117433 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T10:33:30.186509 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=--- Clearing System Traces ---
+timestamp=2026-03-16T10:33:30.221373 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Windows trace cleanup completed.
+timestamp=2026-03-16T10:33:30.550640 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Secure deletion process complete.
+timestamp=2026-03-16T11:29:02.708799 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Scanning for connected Android devices via ADB...
+timestamp=2026-03-16T11:29:02.710066 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=ADB not found. Ensure 'adb' is installed and present in PATH.
+timestamp=2026-03-16T11:29:02.710165 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=ADB device scan failed: ADB_NOT_FOUND
+timestamp=2026-03-16T11:32:54.233062 | level=ERROR | operation_type=GENERAL | target=- | result=FAILED | message=Safety notice: \\.\PHYSICALDRIVE0 appears to be a system-critical drive.
+timestamp=2026-03-16T11:32:54.233477 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Sanitizing file 1/2: high_risk_sample.txt
+timestamp=2026-03-16T11:32:54.235757 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=File encrypted prior to overwrite.
+timestamp=2026-03-16T11:32:54.337534 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Starting Gutmann 32-pass overwrite...
+timestamp=2026-03-16T11:32:54.337659 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 1/32
+timestamp=2026-03-16T11:32:54.382496 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 2/32
+timestamp=2026-03-16T11:32:54.422478 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 3/32
+timestamp=2026-03-16T11:32:54.457320 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 4/32
+timestamp=2026-03-16T11:32:54.501720 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 5/32
+timestamp=2026-03-16T11:32:54.539929 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 6/32
+timestamp=2026-03-16T11:32:54.573790 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 7/32
+timestamp=2026-03-16T11:32:54.602743 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 8/32
+timestamp=2026-03-16T11:32:54.640003 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 9/32
+timestamp=2026-03-16T11:32:54.672649 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 10/32
+timestamp=2026-03-16T11:32:54.704254 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 11/32
+timestamp=2026-03-16T11:32:54.734059 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 12/32
+timestamp=2026-03-16T11:32:54.767663 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 13/32
+timestamp=2026-03-16T11:32:54.796530 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 14/32
+timestamp=2026-03-16T11:32:54.817406 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 15/32
+timestamp=2026-03-16T11:32:54.844541 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 16/32
+timestamp=2026-03-16T11:32:54.867481 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 17/32
+timestamp=2026-03-16T11:32:54.898867 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 18/32
+timestamp=2026-03-16T11:32:54.922141 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 19/32
+timestamp=2026-03-16T11:32:54.954156 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 20/32
+timestamp=2026-03-16T11:32:54.984657 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 21/32
+timestamp=2026-03-16T11:32:55.007450 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 22/32
+timestamp=2026-03-16T11:32:55.037544 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 23/32
+timestamp=2026-03-16T11:32:55.070130 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 24/32
+timestamp=2026-03-16T11:32:55.103102 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 25/32
+timestamp=2026-03-16T11:32:55.132972 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 26/32
+timestamp=2026-03-16T11:32:55.167164 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 27/32
+timestamp=2026-03-16T11:32:55.181964 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 28/32
+timestamp=2026-03-16T11:32:55.197504 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 29/32
+timestamp=2026-03-16T11:32:55.212415 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 30/32
+timestamp=2026-03-16T11:32:55.235285 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 31/32
+timestamp=2026-03-16T11:32:55.266105 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 32/32
+timestamp=2026-03-16T11:32:55.300937 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Verified removal of: high_risk_test
+timestamp=2026-03-16T11:32:55.301040 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Sanitizing file 2/2: probe.txt
+timestamp=2026-03-16T11:32:55.301338 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=File encrypted prior to overwrite.
+timestamp=2026-03-16T11:32:55.329899 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Starting Gutmann 32-pass overwrite...
+timestamp=2026-03-16T11:32:55.330068 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 1/32
+timestamp=2026-03-16T11:32:55.364894 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 2/32
+timestamp=2026-03-16T11:32:55.401836 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 3/32
+timestamp=2026-03-16T11:32:55.436673 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 4/32
+timestamp=2026-03-16T11:32:55.463915 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 5/32
+timestamp=2026-03-16T11:32:55.490246 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 6/32
+timestamp=2026-03-16T11:32:55.504182 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 7/32
+timestamp=2026-03-16T11:32:55.528925 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 8/32
+timestamp=2026-03-16T11:32:55.559532 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 9/32
+timestamp=2026-03-16T11:32:55.583958 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 10/32
+timestamp=2026-03-16T11:32:55.616232 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 11/32
+timestamp=2026-03-16T11:32:55.640116 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 12/32
+timestamp=2026-03-16T11:32:55.673297 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 13/32
+timestamp=2026-03-16T11:32:55.706278 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 14/32
+timestamp=2026-03-16T11:32:55.735446 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 15/32
+timestamp=2026-03-16T11:32:55.753158 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 16/32
+timestamp=2026-03-16T11:32:55.766869 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 17/32
+timestamp=2026-03-16T11:32:55.780747 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 18/32
+timestamp=2026-03-16T11:32:55.793602 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 19/32
+timestamp=2026-03-16T11:32:55.812386 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 20/32
+timestamp=2026-03-16T11:32:55.840707 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 21/32
+timestamp=2026-03-16T11:32:55.865907 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 22/32
+timestamp=2026-03-16T11:32:55.894046 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 23/32
+timestamp=2026-03-16T11:32:55.922727 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 24/32
+timestamp=2026-03-16T11:32:55.953897 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 25/32
+timestamp=2026-03-16T11:32:55.981655 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 26/32
+timestamp=2026-03-16T11:32:56.007927 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 27/32
+timestamp=2026-03-16T11:32:56.031393 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 28/32
+timestamp=2026-03-16T11:32:56.052278 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 29/32
+timestamp=2026-03-16T11:32:56.072394 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 30/32
+timestamp=2026-03-16T11:32:56.086115 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 31/32
+timestamp=2026-03-16T11:32:56.103962 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  Pass 32/32
+timestamp=2026-03-16T11:32:56.125467 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Verified removal of: high_risk_test
+timestamp=2026-03-16T11:32:56.125564 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Removing empty directory structure: D:/Chiperforge/high_risk_test
+timestamp=2026-03-16T11:32:56.125811 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Verified removal of: high_risk_test
+timestamp=2026-03-16T11:32:56.125870 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=--- Starting Free Space Sanitization ---
+timestamp=2026-03-16T11:32:56.125903 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Targeting drive D: for free space wipe.
+timestamp=2026-03-16T11:32:56.159506 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete] ÿþ
+timestamp=2026-03-16T11:32:56.159622 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159657 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S D e l e t e   v 2 . 0 6   -   S e c u r e   f i l e   d e l e t e 
+timestamp=2026-03-16T11:32:56.159684 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159708 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  C o p y r i g h t   ( C )   1 9 9 9 - 2 0 2 6   M a r k   R u s s i n o v i c h 
+timestamp=2026-03-16T11:32:56.159729 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159750 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S y s i n t e r n a l s   -   w w w . s y s i n t e r n a l s . c o m 
+timestamp=2026-03-16T11:32:56.159772 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159792 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159812 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159862 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S Y S I N T E R N A L S   S O F T W A R E   L I C E N S E   T E R M S 
+timestamp=2026-03-16T11:32:56.159886 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159909 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e s e   l i c e n s e   t e r m s   a r e   a n   a g r e e m e n t   b e t w e e n   S y s i n t e r n a l s ( a   w h o l l y   o w n e d   s u b s i d i a r y   o f   M i c r o s o f t   C o r p o r a t i o n )   a n d   y o u . P l e a s e   r e a d   t h e m . T h e y   a p p l y   t o   t h e   s o f t w a r e   y o u   a r e   d o w n l o a d i n g   f r o m   h t t p s : / / s y s i n t e r n a l s . c o m ,   w h i c h   i n c l u d e s   t h e   m e d i a   o n   w h i c h   y o u   r e c e i v e d   i t ,   i f   a n y . T h e   t e r m s   a l s o   a p p l y   t o   a n y   S y s i n t e r n a l s 
+timestamp=2026-03-16T11:32:56.159932 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159952 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   u p d a t e s , 
+timestamp=2026-03-16T11:32:56.159972 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.159992 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * s u p p l e m e n t s , 
+timestamp=2026-03-16T11:32:56.160013 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160036 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * I n t e r n e t   -   b a s e d   s e r v i c e s , 
+timestamp=2026-03-16T11:32:56.160058 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160077 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * a n d   s u p p o r t   s e r v i c e s 
+timestamp=2026-03-16T11:32:56.160097 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160116 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  f o r   t h i s   s o f t w a r e ,   u n l e s s   o t h e r   t e r m s   a c c o m p a n y   t h o s e   i t e m s . I f   s o ,   t h o s e   t e r m s   a p p l y . 
+timestamp=2026-03-16T11:32:56.160140 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160159 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  B Y   U S I N G   T H E   S O F T W A R E ,   Y O U   A C C E P T   T H E S E   T E R M S . I F   Y O U   D O   N O T   A C C E P T   T H E M ,   D O   N O T   U S E   T H E   S O F T W A R E . 
+timestamp=2026-03-16T11:32:56.160190 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160212 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160231 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160249 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  I f   y o u   c o m p l y   w i t h   t h e s e   l i c e n s e   t e r m s ,   y o u   h a v e   t h e   r i g h t s   b e l o w . 
+timestamp=2026-03-16T11:32:56.160269 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160291 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  I N S T A L L A T I O N   A N D   U S E R   R I G H T S 
+timestamp=2026-03-16T11:32:56.160312 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160331 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  Y o u   m a y   i n s t a l l   a n d   u s e   a n y   n u m b e r   o f   c o p i e s   o f   t h e   s o f t w a r e   o n   y o u r   d e v i c e s . 
+timestamp=2026-03-16T11:32:56.160416 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160488 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160521 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160546 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S C O P E   O F   L I C E N S E 
+timestamp=2026-03-16T11:32:56.160570 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160593 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e   s o f t w a r e   i s   l i c e n s e d ,   n o t   s o l d . T h i s   a g r e e m e n t   o n l y   g i v e s   y o u   s o m e   r i g h t s   t o   u s e   t h e   s o f t w a r e . S y s i n t e r n a l s   r e s e r v e s   a l l   o t h e r   r i g h t s . U n l e s s   a p p l i c a b l e   l a w   g i v e s   y o u   m o r e   r i g h t s   d e s p i t e   t h i s   l i m i t a t i o n ,   y o u   m a y   u s e   t h e   s o f t w a r e   o n l y   a s   e x p r e s s l y   p e r m i t t e d   i n   t h i s   a g r e e m e n t . I n   d o i n g   s o ,   y o u   m u s t   c o m p l y   w i t h   a n y   t e c h n i c a l   l i m i t a t i o n s   i n   t h e   s o f t w a r e   t h a t   o n l y   a l l o w   y o u   t o   u s e   i t   i n   c e r t a i n   w a y s . Y o u   m a y   n o t 
+timestamp=2026-03-16T11:32:56.160658 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160683 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   w o r k   a r o u n d   a n y   t e c h n i c a l   l i m i t a t i o n s   i n   t h e   s o f t w a r e ; 
+timestamp=2026-03-16T11:32:56.160706 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160727 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * r e v e r s e   e n g i n e e r ,   d e c o m p i l e   o r   d i s a s s e m b l e   t h e   s o f t w a r e ,   e x c e p t   a n d   o n l y   t o   t h e   e x t e n t   t h a t   a p p l i c a b l e   l a w   e x p r e s s l y   p e r m i t s ,   d e s p i t e   t h i s   l i m i t a t i o n ; 
+timestamp=2026-03-16T11:32:56.160749 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160769 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * m a k e   m o r e   c o p i e s   o f   t h e   s o f t w a r e   t h a n   s p e c i f i e d   i n   t h i s   a g r e e m e n t   o r   a l l o w e d   b y   a p p l i c a b l e   l a w ,   d e s p i t e   t h i s   l i m i t a t i o n ; 
+timestamp=2026-03-16T11:32:56.160789 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160808 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * p u b l i s h   t h e   s o f t w a r e   f o r   o t h e r s   t o   c o p y ; 
+timestamp=2026-03-16T11:32:56.160828 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160847 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * r e n t ,   l e a s e   o r   l e n d   t h e   s o f t w a r e ; 
+timestamp=2026-03-16T11:32:56.160866 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160885 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  * t r a n s f e r   t h e   s o f t w a r e   o r   t h i s   a g r e e m e n t   t o   a n y   t h i r d   p a r t y ;   o r 
+timestamp=2026-03-16T11:32:56.160905 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160924 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   u s e   t h e   s o f t w a r e   f o r   c o m m e r c i a l   s o f t w a r e   h o s t i n g   s e r v i c e s . 
+timestamp=2026-03-16T11:32:56.160942 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160961 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160979 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.160998 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S E N S I T I V E   I N F O R M A T I O N 
+timestamp=2026-03-16T11:32:56.161017 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161063 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  P l e a s e   b e   a w a r e   t h a t ,   s i m i l a r   t o   o t h e r   d e b u g   t o o l s   t h a t   c a p t u r e    p r o c e s s   s t a t e    i n f o r m a t i o n ,   f i l e s   s a v e d   b y   S y s i n t e r n a l s   t o o l s   m a y   i n c l u d e   p e r s o n a l l y   i d e n t i f i a b l e   o r   o t h e r   s e n s i t i v e   i n f o r m a t i o n ( s u c h   a s   u s e r n a m e s ,   p a s s w o r d s ,   p a t h s   t o   f i l e s   a c c e s s e d ,   a n d   p a t h s   t o   r e g i s t r y   a c c e s s e d ) . B y   u s i n g   t h i s   s o f t w a r e ,   y o u   a c k n o w l e d g e   t h a t   y o u   a r e   a w a r e   o f   t h i s   a n d   t a k e   s o l e   r e s p o n s i b i l i t y   f o r   a n y   p e r s o n a l l y   i d e n t i f i a b l e   o r   o t h e r   s e n s i t i v e   i n f o r m a t i o n   p r o v i d e d   t o   M i c r o s o f t   o r   a n y   o t h e r   p a r t y   t h r o u g h   y o u r   u s e   o f   t h e   s o f t w a r e . 
+timestamp=2026-03-16T11:32:56.161091 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161112 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161131 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161150 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  D A T A   C O L L E C T I O N 
+timestamp=2026-03-16T11:32:56.161170 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161189 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e   S y s i n t e r n a l s   t o o l s   d o   n o t   c o l l e c t   a n y   d a t a . P l e a s e   r e f e r   t o   t h e   M i c r o s o f t   P r i v a c y   S t a t e m e n t   -   h t t p s : / / a k a . m s / p r i v a c y   . 
+timestamp=2026-03-16T11:32:56.161208 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161227 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161245 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161264 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  D O C U M E N T A T I O N 
+timestamp=2026-03-16T11:32:56.161286 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161306 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  A n y   p e r s o n   t h a t   h a s   v a l i d   a c c e s s   t o   y o u r   c o m p u t e r   o r   i n t e r n a l   n e t w o r k   m a y   c o p y   a n d   u s e   t h e   d o c u m e n t a t i o n   f o r   y o u r   i n t e r n a l ,   r e f e r e n c e   p u r p o s e s . 
+timestamp=2026-03-16T11:32:56.161326 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161346 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161364 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161382 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  E X P O R T   R E S T R I C T I O N S 
+timestamp=2026-03-16T11:32:56.161402 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161421 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e   s o f t w a r e   i s   s u b j e c t   t o   U n i t e d   S t a t e s   e x p o r t   l a w s   a n d   r e g u l a t i o n s . Y o u   m u s t   c o m p l y   w i t h   a l l   d o m e s t i c   a n d   i n t e r n a t i o n a l   e x p o r t   l a w s   a n d   r e g u l a t i o n s   t h a t   a p p l y   t o   t h e   s o f t w a r e . T h e s e   l a w s   i n c l u d e   r e s t r i c t i o n s   o n   d e s t i n a t i o n s ,   e n d   u s e r s   a n d   e n d   u s e . F o r   a d d i t i o n a l   i n f o r m a t i o n ,   s e e   h t t p s : / / m i c r o s o f t . c o m / e x p o r t i n g   . 
+timestamp=2026-03-16T11:32:56.161445 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161466 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161485 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161503 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  S U P P O R T   S E R V I C E S 
+timestamp=2026-03-16T11:32:56.161523 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161541 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  B e c a u s e   t h i s   s o f t w a r e   i s   " a s   i s ,   "   w e   m a y   n o t   p r o v i d e   s u p p o r t   s e r v i c e s   f o r   i t . 
+timestamp=2026-03-16T11:32:56.161561 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161580 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161598 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161617 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  E N T I R E   A G R E E M E N T 
+timestamp=2026-03-16T11:32:56.161636 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161655 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h i s   a g r e e m e n t ,   a n d   t h e   t e r m s   f o r   s u p p l e m e n t s ,   u p d a t e s ,   I n t e r n e t   -   b a s e d   s e r v i c e s   a n d   s u p p o r t   s e r v i c e s   t h a t   y o u   u s e ,   a r e   t h e   e n t i r e   a g r e e m e n t   f o r   t h e   s o f t w a r e   a n d   s u p p o r t   s e r v i c e s . 
+timestamp=2026-03-16T11:32:56.161675 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161693 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161712 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161730 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  A P P L I C A B L E   L A W 
+timestamp=2026-03-16T11:32:56.161750 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161770 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  U n i t e d   S t a t e s . I f   y o u   a c q u i r e d   t h e   s o f t w a r e   i n   t h e   U n i t e d   S t a t e s ,   W a s h i n g t o n   s t a t e   l a w   g o v e r n s   t h e   i n t e r p r e t a t i o n   o f   t h i s   a g r e e m e n t   a n d   a p p l i e s   t o   c l a i m s   f o r   b r e a c h   o f   i t ,   r e g a r d l e s s   o f   c o n f l i c t   o f   l a w s   p r i n c i p l e s . T h e   l a w s   o f   t h e   s t a t e   w h e r e   y o u   l i v e   g o v e r n   a l l   o t h e r   c l a i m s ,   i n c l u d i n g   c l a i m s   u n d e r   s t a t e   c o n s u m e r   p r o t e c t i o n   l a w s ,   u n f a i r   c o m p e t i t i o n   l a w s ,   a n d   i n   t o r t . 
+timestamp=2026-03-16T11:32:56.161794 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161815 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  O u t s i d e   t h e   U n i t e d   S t a t e s . I f   y o u   a c q u i r e d   t h e   s o f t w a r e   i n   a n y   o t h e r   c o u n t r y ,   t h e   l a w s   o f   t h a t   c o u n t r y   a p p l y . 
+timestamp=2026-03-16T11:32:56.161840 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161860 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161878 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161897 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  L E G A L   E F F E C T 
+timestamp=2026-03-16T11:32:56.161917 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161937 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h i s   a g r e e m e n t   d e s c r i b e s   c e r t a i n   l e g a l   r i g h t s . Y o u   m a y   h a v e   o t h e r   r i g h t s   u n d e r   t h e   l a w s   o f   y o u r   c o u n t r y . Y o u   m a y   a l s o   h a v e   r i g h t s   w i t h   r e s p e c t   t o   t h e   p a r t y   f r o m   w h o m   y o u   a c q u i r e d   t h e   s o f t w a r e . T h i s   a g r e e m e n t   d o e s   n o t   c h a n g e   y o u r   r i g h t s   u n d e r   t h e   l a w s   o f   y o u r   c o u n t r y   i f   t h e   l a w s   o f   y o u r   c o u n t r y   d o   n o t   p e r m i t   i t   t o   d o   s o . 
+timestamp=2026-03-16T11:32:56.161959 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161978 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.161996 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162015 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  D I S C L A I M E R   O F   W A R R A N T Y 
+timestamp=2026-03-16T11:32:56.162035 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162113 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h e   s o f t w a r e   i s   l i c e n s e d   " a s   -   i s . "   Y o u   b e a r   t h e   r i s k   o f   u s i n g   i t . S y s i n t e r n a l s   g i v e s   n o   e x p r e s s   w a r r a n t i e s ,   g u a r a n t e e s   o r   c o n d i t i o n s . Y o u   m a y   h a v e   a d d i t i o n a l   c o n s u m e r   r i g h t s   u n d e r   y o u r   l o c a l   l a w s   w h i c h   t h i s   a g r e e m e n t   c a n n o t   c h a n g e . T o   t h e   e x t e n t   p e r m i t t e d   u n d e r   y o u r   l o c a l   l a w s ,   s y s i n t e r n a l s   e x c l u d e s   t h e   i m p l i e d   w a r r a n t i e s   o f   m e r c h a n t a b i l i t y ,   f i t n e s s   f o r   a   p a r t i c u l a r   p u r p o s e   a n d   n o n   -   i n f r i n g e m e n t . 
+timestamp=2026-03-16T11:32:56.162178 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162207 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162230 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162251 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  L I M I T A T I O N   O N   A N D   E X C L U S I O N   O F   R E M E D I E S   A N D   D A M A G E S 
+timestamp=2026-03-16T11:32:56.162277 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162301 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  Y o u   c a n   r e c o v e r   f r o m   s y s i n t e r n a l s   a n d   i t s   s u p p l i e r s   o n l y   d i r e c t   d a m a g e s   u p   t o   U . S . $ 5 . 0 0 . Y o u   c a n n o t   r e c o v e r   a n y   o t h e r   d a m a g e s ,   i n c l u d i n g   c o n s e q u e n t i a l ,   l o s t   p r o f i t s ,   s p e c i a l ,   i n d i r e c t   o r   i n c i d e n t a l   d a m a g e s . 
+timestamp=2026-03-16T11:32:56.162326 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162347 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h i s   l i m i t a t i o n   a p p l i e s   t o 
+timestamp=2026-03-16T11:32:56.162368 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162388 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   a n y t h i n g   r e l a t e d   t o   t h e   s o f t w a r e ,   s e r v i c e s ,   c o n t e n t ( i n c l u d i n g   c o d e )   o n   t h i r d   p a r t y   I n t e r n e t   s i t e s ,   o r   t h i r d   p a r t y   p r o g r a m s ;   a n d 
+timestamp=2026-03-16T11:32:56.162409 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162430 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  *   c l a i m s   f o r   b r e a c h   o f   c o n t r a c t ,   b r e a c h   o f   w a r r a n t y ,   g u a r a n t e e   o r   c o n d i t i o n ,   s t r i c t   l i a b i l i t y ,   n e g l i g e n c e ,   o r   o t h e r   t o r t   t o   t h e   e x t e n t   p e r m i t t e d   b y   a p p l i c a b l e   l a w . 
+timestamp=2026-03-16T11:32:56.162453 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162473 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  I t   a l s o   a p p l i e s   e v e n   i f   S y s i n t e r n a l s   k n e w   o r   s h o u l d   h a v e   k n o w n   a b o u t   t h e   p o s s i b i l i t y   o f   t h e   d a m a g e s . T h e   a b o v e   l i m i t a t i o n   o r   e x c l u s i o n   m a y   n o t   a p p l y   t o   y o u   b e c a u s e   y o u r   c o u n t r y   m a y   n o t   a l l o w   t h e   e x c l u s i o n   o r   l i m i t a t i o n   o f   i n c i d e n t a l ,   c o n s e q u e n t i a l   o r   o t h e r   d a m a g e s . 
+timestamp=2026-03-16T11:32:56.162497 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162515 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  P l e a s e   n o t e   :   A s   t h i s   s o f t w a r e   i s   d i s t r i b u t e d   i n   Q u e b e c ,   C a n a d a ,   s o m e   o f   t h e   c l a u s e s   i n   t h i s   a g r e e m e n t   a r e   p r o v i d e d   b e l o w   i n   F r e n c h . 
+timestamp=2026-03-16T11:32:56.162537 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162555 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  R e m a r q u e   :   C e   l o g i c i e l   é t a n t   d i s t r i b u é   a u   Q u é b e c ,   C a n a d a ,   c e r t a i n e s   d e s   c l a u s e s   d a n s   c e   c o n t r a t   s o n t   f o u r n i e s   c i   -   d e s s o u s   e n   f r a n ç a i s . 
+timestamp=2026-03-16T11:32:56.162622 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162650 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  	 	       E X O N É R A T I O N   D E   G A R A N T I E . L e   l o g i c i e l   v i s é   p a r   u n e   l i c e n c e   e s t   o f f e r t   «   t e l   q u e l   » . T o u t e   u t i l i s a t i o n   d e   c e   l o g i c i e l   e s t   à   v o t r e   s e u l e   r i s q u e   e t   p é r i l . S y s i n t e r n a l s   n ' a c c o r d e   a u c u n e   a u t r e   g a r a n t i e   e x p r e s s e .   V o u s   p o u v e z   b é n é f i c i e r   d e   d r o i t s   a d d i t i o n n e l s   e n   v e r t u   d u   d r o i t   l o c a l   s u r   l a   p r o t e c t i o n   d u e s   c o n s o m m a t e u r s ,   q u e   c e   c o n t r a t   n e   p e u t   m o d i f i e r .   L a   o u   e l l e s   s o n t   p e r m i s e s   p a r   l e   d r o i t   l o c a l e ,   l e s   g a r a n t i e s   i m p l i c i t e s   d e   q u a l i t é   m a r c h a n d e ,   d ' a d é q u a t i o n   à   u n   u s a g e   p a r t i c u l i e r   e t   d ' a b s e n c e   d e   c o n t r e f a ç o n   s o n t   e x c l u e s . 
+timestamp=2026-03-16T11:32:56.162724 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162779 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  	 	       L I M I T A T I O N   D E S   D O M M A G E S   -   I N T É R Ê T S   E T   E X C L U S I O N   D E   R E S P O N S A B I L I T É   P O U R   L E S   D O M M A G E S . V o u s   p o u v e z   o b t e n i r   d e   S y s i n t e r n a l s   e t   d e   s e s   f o u r n i s s e u r s   u n e   i n d e m n i s a t i o n   e n   c a s   d e   d o m m a g e s   d i r e c t s   u n i q u e m e n t   à   h a u t e u r   d e   5 ,   0 0   $   U S . V o u s   n e   p o u v e z   p r é t e n d r e   à   a u c u n e   i n d e m n i s a t i o n   p o u r   l e s   a u t r e s   d o m m a g e s ,   y   c o m p r i s   l e s   d o m m a g e s   s p é c i a u x ,   i n d i r e c t s   o u   a c c e s s o i r e s   e t   p e r t e s   d e   b é n é f i c e s . 
+timestamp=2026-03-16T11:32:56.162808 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162831 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162852 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162873 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  	 	       C e t t e   l i m i t a t i o n   c o n c e r n e   : 
+timestamp=2026-03-16T11:32:56.162893 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162914 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  t o u t   c e   q u i   e s t   r e l i é   a u   l o g i c i e l ,   a u x   s e r v i c e s   o u   a u   c o n t e n u ( y   c o m p r i s   l e   c o d e )   f i g u r a n t   s u r   d e s   s i t e s   I n t e r n e t   t i e r s   o u   d a n s   d e s   p r o g r a m m e s   t i e r s ;   e t 
+timestamp=2026-03-16T11:32:56.162937 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.162958 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  l e s   r é c l a m a t i o n s   a u   t i t r e   d e   v i o l a t i o n   d e   c o n t r a t   o u   d e   g a r a n t i e ,   o u   a u   t i t r e   d e   r e s p o n s a b i l i t é   s t r i c t e ,   d e   n é g l i g e n c e   o u   d ' u n e   a u t r e   f a u t e   d a n s   l a   l i m i t e   a u t o r i s é e   p a r   l a   l o i   e n   v i g u e u r . 
+timestamp=2026-03-16T11:32:56.162982 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163002 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163021 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163073 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  E l l e   s ' a p p l i q u e   é g a l e m e n t ,   m ê m e   s i   S y s i n t e r n a l s   c o n n a i s s a i t   o u   d e v r a i t   c o n n a î t r e   l ' é v e n t u a l i t é   d ' u n   t e l   d o m m a g e .   S i   v o t r e   p a y s   n ' a u t o r i s e   p a s   l ' e x c l u s i o n   o u   l a   l i m i t a t i o n   d e   r e s p o n s a b i l i t é   p o u r   l e s   d o m m a g e s   i n d i r e c t s ,   a c c e s s o i r e s   o u   d e   q u e l q u e   n a t u r e   q u e   c e   s o i t ,   i l   s e   p e u t   q u e   l a   l i m i t a t i o n   o u   l ' e x c l u s i o n   c i   -   d e s s u s   n e   s ' a p p l i q u e r a   p a s   à   v o t r e   é g a r d . 
+timestamp=2026-03-16T11:32:56.163099 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163120 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  E F F E T   J U R I D I Q U E . L e   p r é s e n t   c o n t r a t   d é c r i t   c e r t a i n s   d r o i t s   j u r i d i q u e s . V o u s   p o u r r i e z   a v o i r   d ' a u t r e s   d r o i t s   p r é v u s   p a r   l e s   l o i s   d e   v o t r e   p a y s .   L e   p r é s e n t   c o n t r a t   n e   m o d i f i e   p a s   l e s   d r o i t s   q u e   v o u s   c o n f è r e n t   l e s   l o i s   d e   v o t r e   p a y s   s i   c e l l e s - c i   n e   l e   p e r m e t t e n t   p a s . 
+timestamp=2026-03-16T11:32:56.163144 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163163 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163183 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163202 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  T h i s   i s   t h e   f i r s t   r u n   o f   t h i s   p r o g r a m .   Y o u   m u s t   a c c e p t   E U L A   t o   c o n t i n u e . 
+timestamp=2026-03-16T11:32:56.163222 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163241 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  U s e   - a c c e p t e u l a   t o   a c c e p t   E U L A . 
+timestamp=2026-03-16T11:32:56.163261 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163281 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.163300 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.164320 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [SDelete]  
+timestamp=2026-03-16T11:32:56.189905 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] To remove as much data as possible, please close all other applications while
+timestamp=2026-03-16T11:32:56.190027 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] running CIPHER /W.
+timestamp=2026-03-16T11:32:56.190075 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing 0x00
+timestamp=2026-03-16T11:41:27.895290 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing 0xFF
+timestamp=2026-03-16T11:47:01.745675 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] Writing Random Numbers
+timestamp=2026-03-16T11:54:45.278313 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T11:54:45.278562 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T11:54:45.278626 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=  [Cipher] ....................................................................................................
+timestamp=2026-03-16T11:54:45.302542 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=--- Clearing System Traces ---
+timestamp=2026-03-16T11:54:45.306649 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Windows trace cleanup completed.
+timestamp=2026-03-16T11:54:45.347835 | level=INFO | operation_type=GENERAL | target=- | result=SUCCESS | message=Secure deletion process complete.
